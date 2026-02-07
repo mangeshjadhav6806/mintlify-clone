@@ -1,0 +1,137 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #0d3b4c;
+    color: white;
+}
+
+.navbar img {
+    height: 30px;
+}
+
+.navbar nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+}
+
+.nav-buttons button {
+    margin-left: 10px;
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: none;
+}
+
+.primary {
+    background: white;
+}
+
+.contact {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+}
+
+
+.hero {
+    height: 500px;
+    background: linear-gradient(to bottom, #0d3b4c, #2ba58a),
+                url("https://images.unsplash.com/photo-1534081333815-ae5019106622");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.email-box {
+    margin-top: 20px;
+}
+
+.email-box input {
+    padding: 12px;
+    width: 250px;
+    border-radius: 25px;
+    border: none;
+}
+
+.email-box button {
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: none;
+    margin-left: 10px;
+}
+
+.docs {
+    display: flex;
+    padding: 40px;
+    background: #f5f5f5;
+}
+
+.sidebar {
+    width: 200px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.docs-content {
+    margin-left: 40px;
+}
+
+.card-container {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logos {
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+}
+
+.logos img {
+    height: 40px;
+}
+
+
+.cta {
+    background: #0d3b4c;
+    color: white;
+    text-align: center;
+    padding: 60px;
+}
+
+.cta button {
+    padding: 12px 25px;
+    margin-top: 20px;
+}
+.footer {
+    display: flex;
+    justify-content: space-around;
+    background: #222;
+    color: white;
+    padding: 40px;
+}
